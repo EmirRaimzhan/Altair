@@ -1,0 +1,188 @@
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    background: linear-gradient(90deg,rgba(184, 182, 81, 1) 7%, rgba(184, 81, 81, 1) 22%, rgba(145, 62, 176, 1) 42%, rgba(187, 88, 126, 1) 70%, rgba(90, 88, 187, 1) 83%, rgba(184, 187, 88, 1) 90%);
+    padding: 20px;
+}
+
+.item {
+    margin-right: 10px;
+}
+
+
+.item:hover {
+    padding: 5px;
+    text-decoration: none;
+    background: linear-gradient(90deg,rgba(247, 10, 10, 1) 13%, rgba(10, 139, 14, 1) 48%, rgba(29, 10, 240, 1) 88%);
+    transition-duration: 3s;
+}
+
+.start {
+    margin-right: auto;
+}
+
+h1 {
+    color: white;
+    background-color: blueviolet;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+}
+
+
+.img {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+body {
+    background-image: url(Living\ room.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+p {
+    color: white;
+    background: linear-gradient(90deg,rgba(247, 10, 10, 1) 29%, rgba(46, 17, 237, 1) 71%);
+}
+
+img {
+    border-radius: 15px;
+    border: 7px orange solid;
+}
+
+.games {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.gm {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 25px;
+    border-radius: 20px;
+    font-size: 15px;
+    color: white;
+    background-color: #FF4646;
+    border: none;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.btn:hover {
+    background-color: #301CA0;
+    transition-duration: 3s;
+}
+
+.sk {
+    display: flex;
+    justify-content: space-around;
+}
+
+.form {
+    color: white;
+}
+
+.lz {
+    display: flex;
+    justify-content: space-around;
+}
+
+.sn {
+    display: flex;
+    justify-content: space-around;
+}
+
+#myVideo {
+    width: 30%;
+}
+
+
+#myVideoTwo {
+    width: 30%;
+}
+
+.video {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+@media all and (max-width: 500px){
+    .img {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+   }
+
+   .games {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+   }
+
+   .sk {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+    width: 200px;
+   }
+
+   .lz {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+    width: 200px;
+   }
+
+   .sn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+    width: 200px;
+   }
+
+   .video {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+   }
+
+   #myVideo {
+    width: 45%;
+   }
+
+   #myVideoTwo {
+    width: 45%;
+   }
+}
+
+@media all and (max-width: 800px){
+   .img {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+   }
+
+   .games {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-content: center;
+   }
+}
